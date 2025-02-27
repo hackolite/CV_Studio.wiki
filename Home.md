@@ -18,7 +18,5 @@
 
 - **Environmental Preservation**: Monitor environmental changes, detect pollution, and analyze ecosystems through intelligent image processing, helping to protect the environment.
 
-## Conclusion
-
 CV_Studio offers an intuitive interface that makes it easy for developers and businesses to create powerful, customized workflows for a variety of applications, promoting innovation in smart technologies and data-driven solutions.
 
